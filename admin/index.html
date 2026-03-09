@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0f1724" />
+    <title>Admin FurryFix</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="loginView" class="view active">
+      <div class="login-card">
+        <h1>FurryFix — Panel Admin</h1>
+        <form id="loginForm">
+          <label>Usuario
+            <input type="text" name="username" required>
+          </label>
+          <label>Contraseña
+            <input type="password" name="password" required>
+          </label>
+          <button class="btn primary" type="submit">Entrar</button>
+          <p id="loginError" class="error"></p>
+        </form>
+      </div>
+    </div>
+
+    <div id="adminView" class="view">
+      <header class="admin-header">
+        <h1>FurryFix — Solicitudes de contacto</h1>
+        <div class="admin-controls">
+          <button id="themeToggle" class="btn secondary" aria-label="Cambiar tema">🌗</button>
+          <button id="logoutBtn" class="btn secondary">Cerrar sesión</button>
+        </div>
+      </header>
+
+      <main class="admin-main">
+        <div id="contactosList" class="contactos-list"></div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

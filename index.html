@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0f1724" />
+    <title>FurryFix - Reparación & Software</title>
+    <meta name="description" content="FurryFix: reparación de PCs, instalación de software en Windows y Linux" />
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-row">
+        <a class="logo" href="#">FurryFix</a>
+        <nav class="nav">
+          <a href="#servicios">Servicios</a>
+          <a href="#precios">Precios</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <button id="themeToggle" class="btn secondary" aria-label="Cambiar tema">🌗</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero reveal">
+        <div class="container hero-grid">
+          <div>
+            <h1>FurryFix — Reparación de computadoras & Instalación de software</h1>
+            <p>Soporte técnico profesional para Windows y Linux. Montaje, diagnóstico, eliminación de malware y configuración personalizada.</p>
+            <a class="btn primary" href="#contacto">Solicitar presupuesto</a>
+          </div>
+          <div class="hero-card">
+            <div class="mascot">🐾</div>
+            <p class="small">Servicio rápido, confiable y con buen rollo furry.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicios" class="container services reveal">
+        <h2>Servicios</h2>
+        <div class="grid">
+          <article class="card reveal">
+            <h3>Reparación de hardware</h3>
+            <p>Diagnóstico, reparación y reemplazo de componentes: fuente, placa, RAM, disco, pantallas y más.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Instalación Windows</h3>
+            <p>Instalación limpia de Windows, controladores, optimización y protección contra malware.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Instalación Linux</h3>
+            <p>Distribuciones a medida (Ubuntu, Debian, Fedora, Arch). Configuración de usuarios, entornos de escritorio y software.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Soporte y formación</h3>
+            <p>Asesoría, copias de seguridad, migración de datos y formación básica para usar tu sistema con confianza.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Capacitación MongoDB</h3>
+            <p>Entrenamiento en bases de datos NoSQL con MongoDB: diseño de esquemas, consultas, índices y despliegue.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="precios" class="container pricing reveal">
+        <h2>Precios en México (MXN) — Instalación de software</h2>
+        <div class="pricing-tables">
+          <div class="price-table-card">
+            <h3>Windows — Instalación de software</h3>
+            <table class="price-table" role="table">
+              <thead>
+                <tr>
+                  <th>Servicio</th>
+                  <th>Precio (MXN)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Instalación limpia de Windows (incluye drivers)</td><td>$700</td></tr>
+                <tr><td>Instalación de controladores y actualizaciones</td><td>$250</td></tr>
+                <tr><td>Instalación de paquete ofimático</td><td>$300</td></tr>
+                <tr><td>Instalación y configuración antivirus</td><td>$200</td></tr>
+                <tr><td>Optimización y limpieza del sistema</td><td>$350</td></tr>
+                <tr><td>Soporte remoto (por hora)</td><td>$250/h</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="price-table-card">
+            <h3>Linux — Instalación de software</h3>
+            <table class="price-table" role="table">
+              <thead>
+                <tr>
+                  <th>Servicio</th>
+                  <th>Precio (MXN)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Instalación de distribución Linux (config básica)</td><td>$450</td></tr>
+                <tr><td>Configuración de controladores y hardware</td><td>$200</td></tr>
+                <tr><td>Instalación de entorno de desarrollo / LAMP</td><td>$300</td></tr>
+                <tr><td>Instalación de software libre y repositorios</td><td>$200</td></tr>
+                <tr><td>Optimización y ajustes de rendimiento</td><td>$300</td></tr>
+                <tr><td>Soporte remoto (por hora)</td><td>$200/h</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="container contact reveal">
+        <h2>Contacto</h2>
+        <form id="contactForm">
+          <div class="form-row">
+            <label>Nombre
+              <input type="text" name="name" required>
+            </label>
+            <label>Email
+              <input type="email" name="email" required>
+            </label>
+          </div>
+          <label>Servicio
+            <select name="service">
+              <option>Reparación hardware</option>
+              <option>Instalación Windows</option>
+              <option>Instalación Linux</option>
+              <option>Soporte / Formación</option>
+              <option>Capacitación MongoDB</option>
+            </select>
+          </label>
+          <label>Mensaje
+            <textarea name="message" rows="4"></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Enviar solicitud</button>
+          </div>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> FurryFix — Reparación de computadoras.</p>
+        <div id="socialLinks" class="social-links" aria-label="Redes sociales"></div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
